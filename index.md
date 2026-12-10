@@ -13,7 +13,7 @@ title: "怪奇小店 · Oddity Shop | 隐私政策 · Privacy Policy"
 **运营主体**　FojoGames  
 **隐私联系邮箱**　fojoGames@outlook.com
 
-本政策适用于FojoGames提供的《怪奇小店》国际版 iOS 应用。你可以在设备上游玩和保存进度，也可以使用 Game Center、iCloud 云存档和问题反馈功能。本政策说明这些功能如何处理你的信息，以及你可以如何管理这些信息。
+本政策适用于FojoGames提供的《怪奇小店》国际版 iOS 应用。你可以在设备上游玩和保存进度，也可以使用 Game Center 和 iCloud 云存档。本政策说明这些功能如何处理你的信息，以及你可以如何管理这些信息。
 
 ## 一、设备上的游戏存档
 
@@ -35,23 +35,21 @@ title: "怪奇小店 · Oddity Shop | 隐私政策 · Privacy Policy"
 
 你可以随时停止使用云存档。如果你希望管理或删除已有云备份，可以通过本政策所列邮箱联系我们，获取操作指引。涉及 Apple 账户内数据的操作，可能需要你本人在设备上完成。
 
-## 四、问题反馈与客服联系
+## 四、客服邮件
 
-如果你通过游戏提交意见，FojoGames会接收并处理你填写的反馈内容，用于了解问题和改进游戏。请只填写与问题有关的信息，避免在反馈中提供 Apple 账户密码、验证码或支付信息。
-
-如果你通过电子邮件联系我们，我们会收到你的邮箱地址、邮件正文及你主动发送的附件，并使用这些信息回复和处理你的请求。
+如果你通过客服邮箱 **fojoGames@outlook.com** 联系我们，我们会收到你的邮箱地址、邮件正文及你主动发送的附件，并使用这些信息回复和处理你的请求。请只发送与请求有关的信息，避免在邮件中提供 Apple 账户密码、验证码或支付信息。
 
 ## 五、信息的保存与删除
 
 - **本地游戏数据**保存在你的设备上。你可以在游戏内管理存档，也可以通过删除 App 移除该设备上的应用数据。
 - **iCloud 备份**独立于本地存档保存。即使删除本机上的游戏，之前创建的云备份也可能继续保留在你的 iCloud 账户中。
-- **反馈和往来邮件。** 游戏内文字反馈自收到之日起最多保留 30 天。客服邮件及附件在处理请求期间保留，结案后最多再保留 30 天。无需回复或跟进的邮件，自收到之日起最多保留 30 天。期限届满时，我们从反馈服务器删除对应的反馈记录，并从客服邮箱中删除相应的往来邮件及附件，同时清除“已删除邮件”中的对应副本。如法律要求继续保存部分记录，我们会在相应期限内保留必要信息。
+- **客服邮件及附件。** 客服邮件及附件在处理请求期间保留，结案后最多再保留 30 天。无需回复或跟进的邮件，自收到之日起最多保留 30 天。期限届满时，我们从客服邮箱中删除相应的往来邮件及附件，同时清除“已删除邮件”中的对应副本。如法律要求继续保存部分记录，我们会在相应期限内保留必要信息。
 
 ## 六、你的选择与联系方式
 
-你可以自行决定是否使用云存档或提交反馈。你可以发邮件至 **fojoGames@outlook.com**，询问我们是否保存了与你有关的客服资料，或依适用法律请求查阅、更正、删除相关信息，以及撤回此前作出的同意。
+你可以自行决定是否使用云存档或通过邮件联系客服。你可以发邮件至 **fojoGames@outlook.com**，询问我们是否保存了与你有关的客服资料，或依适用法律请求查阅、更正、删除相关信息，以及撤回此前作出的同意。
 
-为帮助我们找到正确的记录，请在邮件中注明 **《怪奇小店》国际版**、你希望办理的事项，以及大致的提交时间。我们可能需要核实该请求与你的关联，以避免误删或披露其他玩家的资料。
+为帮助我们找到正确的记录，请在邮件中注明 **《怪奇小店》国际版**、你希望办理的事项，以及大致的邮件发送时间。我们可能需要核实该请求与你的关联，以避免误删或披露其他玩家的资料。
 
 ## 七、政策更新
 
@@ -69,7 +67,7 @@ title: "怪奇小店 · Oddity Shop | 隐私政策 · Privacy Policy"
 **Operator**　FojoGames  
 **Privacy contact**　fojoGames@outlook.com
 
-This policy applies to the international iOS version of *Oddity Shop*, operated by FojoGames. You can play and save your progress on your device. You can also use Game Center, back up your game to iCloud, or contact support. This policy explains how these features handle your information and the choices available to you.
+This policy applies to the international iOS version of *Oddity Shop*, operated by FojoGames. You can play and save your progress on your device. You can also use Game Center and back up your game to iCloud. This policy explains how these features handle your information and the choices available to you.
 
 ## 1. Game saves on your device
 
@@ -91,23 +89,21 @@ When you select **iCloud Restore**, the game retrieves the available backups and
 
 You can stop using cloud saves at any time. If you need help managing or deleting an existing backup, you can contact us at the privacy email address below. Some actions involving data in your Apple account may require you to use your own device.
 
-## 4. Feedback and support
+## 4. Support emails
 
-If you submit feedback in the game, FojoGames receives and processes the text you enter to investigate issues and improve the game. Please share only information relevant to your feedback. Keep your Apple account password, verification codes, and payment details out of your message.
-
-If you email us, we receive your email address, the contents of your message, and any attachments you choose to send. We use this information to respond to and handle your request.
+If you email us at **fojoGames@outlook.com**, we receive your email address, the contents of your message, and any attachments you choose to send. We use this information to respond to and handle your request. Please include only information relevant to your request and keep your Apple account password, verification codes, and payment details out of your email.
 
 ## 5. Retention and deletion
 
 - **Local game data** is stored on your device. You can manage your saves in the game or delete the app to remove its local data from that device.
 - **iCloud backups** are stored separately from local saves. An existing backup may remain in your iCloud account after you delete the game from your device.
-- **Feedback and correspondence.** We retain in-game written feedback for up to 30 days after receipt. We keep support emails and attachments while a request is open and for up to 30 days after it is resolved. Emails that require no reply or follow-up are kept for up to 30 days after receipt. When the applicable period ends, we delete the corresponding feedback records from our feedback server and remove the relevant messages and attachments from our support mailbox, including copies in the Trash folder. Where the law requires us to retain certain records for longer, we keep the necessary information for the required period.
+- **Support emails and attachments.** We keep support emails and attachments while a request is open and for up to 30 days after it is resolved. Emails that require no reply or follow-up are kept for up to 30 days after receipt. When the applicable period ends, we remove the relevant messages and attachments from our support mailbox, including copies in the Trash folder. Where the law requires us to retain certain records for longer, we keep the necessary information for the required period.
 
 ## 6. Your choices and how to contact us
 
-You choose whether to use cloud saves or submit feedback. To ask whether we hold support records relating to you, email **fojoGames@outlook.com**. You may also use this address to request access, correction, or deletion, or to withdraw consent you previously gave, as provided under applicable law.
+You choose whether to use cloud saves or contact support by email. To ask whether we hold support records relating to you, email **fojoGames@outlook.com**. You may also use this address to request access, correction, or deletion, or to withdraw consent you previously gave, as provided under applicable law.
 
-To help us locate your records, please mention the **international iOS version of Oddity Shop**, describe your request, and give the approximate date of your submission. We may need to verify that the request relates to you to protect other players’ records from accidental deletion or disclosure.
+To help us locate your records, please mention the **international iOS version of Oddity Shop**, describe your request, and give the approximate date you emailed us. We may need to verify that the request relates to you to protect other players’ records from accidental deletion or disclosure.
 
 ## 7. Changes to this policy
 
